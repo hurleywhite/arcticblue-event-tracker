@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T00:00:00Z",
-  "build_date": "2026-12-06",
+  "generated_at": "2026-12-07T00:00:00Z",
+  "build_date": "2026-12-07",
   "source": "arcticblue-event-tracker",
   "canonical_url": "https://arcticblue-event-tracker-deploy.vercel.app/events.json",
   "counts": {
-    "today": 0,
-    "upcoming": 27,
+    "today": 1,
+    "upcoming": 26,
     "archived": 242,
     "total": 269
   },
@@ -25,7 +25,7 @@
       "priority_full": "High",
       "why": "World's largest tech exposition (180,000+ attendees, 46th edition); GITEX Scale Summit centers AI governance and data sovereignty; critical for ArcticBlue's active GCC client base (Gulf Air, BBK, Tamkeen); largest single enterprise tech event globally in Q4.",
       "url": "https://gitex.com",
-      "status": "upcoming",
+      "status": "today",
       "about": "GITEX GLOBAL 2026 at Dubai Exhibition Centre, Expo City. Summit on Dec 7 (Dubai World Trade Centre) + 4-day Expo Dec 8\u201311 (Expo City). 180,000+ attendees from 200+ countries. GITEX Scale Summit focuses on AI governance, data sovereignty, and industrial AI transformation. Co-located with Expand North Star. 46th edition.",
       "focus_areas": "Enterprise AI governance and data sovereignty (GITEX Scale Summit); Industrial AI and enterprise digital transformation in GCC/MEA; Agentic AI at global enterprise scale; AI investment and sovereign AI strategy; Digital economy and enterprise technology leadership (GCC focus)",
       "typical_attendees": "Ministers, CIOs, CTOs, CEOs, enterprise technology leaders, investors from GCC, MEA, Europe, and Asia; 180,000+ from 200+ countries",
