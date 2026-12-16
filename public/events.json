@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T00:00:00Z",
-  "build_date": "2026-12-14",
+  "generated_at": "2026-12-15T00:00:00Z",
+  "build_date": "2026-12-15",
   "source": "arcticblue-event-tracker",
   "canonical_url": "https://arcticblue-event-tracker-deploy.vercel.app/events.json",
   "counts": {
-    "today": 0,
-    "upcoming": 23,
+    "today": 1,
+    "upcoming": 22,
     "archived": 246,
     "total": 269
   },
@@ -25,7 +25,7 @@
       "priority_full": "Medium",
       "why": "World Summit AI's Gulf edition \u2014 ideal for ArcticBlue's active GCC client base (Gulf Air, BBK, Tamkeen); sovereign AI and enterprise adoption focus at the heart of the Gulf's AI investment surge.",
       "url": "https://qatar.worldsummit.ai",
-      "status": "upcoming",
+      "status": "today",
       "about": "World Summit AI's Gulf edition, part of the WSAI Global Summit Series alongside the Amsterdam flagship. Draws Gulf and international enterprise AI leaders, government officials and investors. Strong sovereign-AI and enterprise-adoption themes; co-organised with Qatari AI ecosystem partners.",
       "focus_areas": "Enterprise AI adoption in GCC and MENA; Sovereign AI infrastructure and governance; AI for government and regulated industries; Gulf enterprise transformation with AI; AI investment and economic impact in the Gulf",
       "typical_attendees": "CEOs, CIOs, government ministers, enterprise technology leaders, VCs; Gulf and international mix with strong government/enterprise representation",
